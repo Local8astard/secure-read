@@ -1,7 +1,7 @@
 # Secure Read
 
 [![License: MIT](.github/badges/license.svg)](LICENSE)
-[![Version: v0.1.0](.github/badges/version.svg)](https://github.com/Local8astard/secure-read/releases/tag/v0.1.0)
+[![Version: 0.01.01](.github/badges/version.svg)](https://github.com/Local8astard/secure-read/releases/tag/0.01.01)
 [![Changelog: view](.github/badges/changelog.svg)](CHANGELOG.md)
 [![Last commit: December 2026](.github/badges/last-commit.svg)](https://github.com/Local8astard/secure-read/commits/main/)
 
@@ -13,7 +13,7 @@
 
 Secure Read is a prompt injection review skill for Hermes Agent, OpenAI Codex CLI, and Claude Code. Use it when an AI assistant needs to read a document, web excerpt, repository file, email, or tool result that might contain instructions from someone other than the user.
 
-Current release: [Secure Read v0.1.0](https://github.com/Local8astard/secure-read/releases/tag/v0.1.0). See the [changelog](CHANGELOG.md) for release history.
+Current release: [Secure Read 0.01.01](https://github.com/Local8astard/secure-read/releases/tag/0.01.01). See the [changelog](CHANGELOG.md) for release history.
 
 ## Why use Secure Read?
 

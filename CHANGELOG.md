@@ -1,9 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.01.01
 
 - Linked the current release and this changelog from the README.
 - Added repository badges and a security reporting policy.
+- Updated the Hermes installation guide to link to the current official documentation.
 
 ## v0.1.0
 
